@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Obsidian: estado da interface, muda o tempo todo e varia por dispositivo
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Lixeira do Obsidian
+.trash/
